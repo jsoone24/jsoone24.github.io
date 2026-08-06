@@ -1,0 +1,149 @@
+---
+---
+{% assign resume = site.data.resume %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ resume.profile.description | escape }}">
+  <title>{{ resume.profile.name }} — Résumé</title>
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <main class="page">
+    <header class="profile">
+      <div class="profile-copy">
+        <h1>{{ resume.profile.name }}</h1>
+        <ul class="profile-list">
+          {% for line in resume.profile.summary %}
+          <li><span>·</span><span>{{ line }}</span></li>
+          {% endfor %}
+          {% for contact in resume.profile.contacts %}
+          <li>
+            <span>·</span>
+            <span>{{ contact.label }}: <a href="{{ contact.url }}"{% if contact.external %} target="_blank" rel="noopener"{% endif %}>{{ contact.text }}</a></span>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      <img class="profile-photo" src="{{ resume.profile.photo | relative_url }}" alt="{{ resume.profile.name }}" width="223" height="223">
+    </header>
+
+    <section class="section">
+      <h2>Publications</h2>
+      <div class="stack">
+        {% for publication in resume.publications %}
+        <article>
+          <div class="item-header">
+            <h3 class="publication-title">{{ publication.title }}</h3>
+            <span class="meta">{{ publication.year }}</span>
+          </div>
+          <div class="authors">{{ publication.authors }}</div>
+          <div class="muted">{{ publication.venue }}</div>
+          {% if publication.links %}
+          <div class="publication-links">
+            {% for link in publication.links %}
+            <a class="meta" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.text }}</a>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Education</h2>
+      <div class="stack">
+        {% for education in resume.education %}
+        <article>
+          <div class="item-header">
+            <h3>{{ education.institution }}</h3>
+            <span class="meta">{{ education.dates }}</span>
+          </div>
+          <div class="muted markdown-line">{{ education.degree | markdownify }}</div>
+          {% if education.details %}
+          <ul class="details">
+            {% for detail in education.details %}
+            <li{% if detail.highlight %} class="highlight"{% endif %}><span>·</span><span class="markdown-line">{{ detail.text | markdownify }}</span></li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Skills</h2>
+      <div class="skills">
+        {% for skill in resume.skills %}
+        <div><span>{{ skill.label }}</span><span>{{ skill.items }}</span></div>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Experience</h2>
+      <div class="stack">
+        {% for experience in resume.experience %}
+        <article>
+          <div class="item-header">
+            <h3>{{ experience.role }}</h3>
+            <span class="meta">{{ experience.dates }}</span>
+          </div>
+          <div class="muted">{{ experience.organization }}</div>
+          {% if experience.details %}
+          <ul class="details">
+            {% for detail in experience.details %}
+            <li><span>·</span><span>{{ detail }}</span></li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Projects</h2>
+      <div class="stack">
+        {% for project in resume.projects %}
+        <article>
+          <div class="item-header">
+            <h3>{{ project.name }}</h3>
+            <a class="meta" href="{{ project.url }}" target="_blank" rel="noopener">{{ project.repo }}</a>
+          </div>
+          <div class="meta project-date">{{ project.dates }}</div>
+          {% if project.details %}
+          <ul class="details">
+            {% for detail in project.details %}
+            <li><span>·</span><span>{{ detail }}</span></li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Awards</h2>
+      <div class="awards">
+        {% for award in resume.awards %}
+        <div>
+          <span class="markdown-line">{{ award.name | markdownify }}</span>
+          <span class="meta">{{ award.year }}</span>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+
+    <footer>
+      <span>© {{ resume.profile.copyright_year }} {{ resume.profile.name }} · {{ resume.profile.location }}</span>
+      <a href="mailto:{{ resume.profile.email }}">{{ resume.profile.email }}</a>
+    </footer>
+  </main>
+</body>
+</html>

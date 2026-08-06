@@ -1,0 +1,9 @@
+title: "Jongsoo Han"
+description: "Personal résumé and research profile of Jongsoo Han."
+url: "https://jsoone24.github.io"
+baseurl: ""
+exclude:
+  - LICENSE
+  - NOTICE.md
+  - README.md
+  - licenses

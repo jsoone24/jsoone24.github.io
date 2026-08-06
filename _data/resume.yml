@@ -1,0 +1,111 @@
+profile:
+  name: "Jongsoo Han"
+  description: "Jongsoo Han — security researcher working on autonomous systems, sensor fusion, and UAV control pipelines."
+  photo: "/assets/profile.jpg"
+  location: "Republic of Korea"
+  email: "jsoone24@gmail.com"
+  copyright_year: 2026
+  summary:
+    - "M.S. in Computer Science and Engineering, POSTECH — Computer Security Lab"
+    - "Security of autonomous systems: sensor fusion and UAV control pipelines"
+    - "Learning-based attacks on cyber-physical systems"
+  contacts:
+    - label: "Email"
+      text: "jsoone24@gmail.com"
+      url: "mailto:jsoone24@gmail.com"
+    - label: "GitHub"
+      text: "github.com/jsoone24"
+      url: "https://github.com/jsoone24"
+      external: true
+    - label: "LinkedIn"
+      text: "linkedin.com/in/jongsoo-han"
+      url: "https://www.linkedin.com/in/jongsoo-han"
+      external: true
+
+publications:
+  - title: "Blind Spot in Sensor Fusion: Exploiting an Architectural Vulnerability to Hijack and Precisely Control UAVs"
+    year: "2026"
+    authors: "Jongsoo Han, Seulbae Kim"
+    venue: "USENIX Symposium on Vehicle Security and Privacy (VehicleSec) 2026 · to appear"
+    links:
+      - text: "github.com/postech-compsec/GAP"
+        url: "https://github.com/postech-compsec/GAP"
+
+education:
+  - institution: "Pohang University of Science and Technology (POSTECH)"
+    dates: "Sep 2024 — Aug 2026"
+    degree: "M.S., Department of Computer Science and Engineering · [Computer Security Lab](https://compsec.postech.ac.kr/)"
+    details:
+      - text: "Advised by Prof. [Seulbae Kim](https://seulbae-security.github.io) · GPA 3.65 / 4.3"
+      - text: "Thesis: [Blind Spot in Sensor Fusion: Exploiting an Architectural Vulnerability to Hijack and Precisely Control UAVs](https://postech.dcollection.net/srch/srchDetail/200001022658)"
+      - text: "Coursework: Binary Analysis & Exploitation, Reinforcement Learning, Machine Learning, Computational Imaging, Drone-based IT Convergence"
+  - institution: "Soongsil University"
+    dates: "Mar 2017 — Aug 2024"
+    degree: "B.S. in Engineering · School of AI Convergence"
+    details:
+      - text: "Graduated 2nd in class (2 / 16) · GPA 4.2 / 4.5"
+        highlight: true
+      - text: "Coursework: Advanced Programming (C++), Sensors Motion & Robotics Engineering, Data Structures, Algorithms, Operating Systems, Computer Architecture"
+
+skills:
+  - label: "Languages"
+    items: "Python, C++, C, Java"
+  - label: "Technologies"
+    items: "PX4, ArduPilot, ROS, PyTorch, Git, Hyperledger Fabric"
+  - label: "Environment"
+    items: "Linux, WSL, macOS, Windows, VSCode, Visual Studio, Vim"
+
+experience:
+  - role: "Teaching Assistant — Operating Systems"
+    dates: "Sep — Dec 2025"
+    organization: "Pohang University of Science and Technology · Department of Computer Science and Engineering"
+    details:
+      - "Pintos labs — threads, user programs, virtual memory"
+  - role: "Exchange Student"
+    dates: "Sep — Dec 2023"
+    organization: "Technological University Dublin · School of Computer Science"
+  - role: "Teaching Assistant — Basic Programming"
+    dates: "Mar — Jun 2022"
+    organization: "Soongsil University"
+  - role: "Teaching Assistant — Computer Architecture"
+    dates: "Sep — Dec 2021"
+    organization: "Soongsil University"
+    details:
+      - "32-bit ARM assembly labs — calling conventions, stack and recursion, sorting and matrix multiplication"
+  - role: "Undergraduate Research Intern"
+    dates: "Jan — Dec 2021"
+    organization: "Soongsil University · Network Computing Lab (NCLab)"
+    details:
+      - "Embedded systems, the Linux kernel, and the FAT / EXT2 filesystems; planned the AirPost project"
+
+projects:
+  - name: "o_vote — Blockchain Voting System"
+    repo: "jsoone24/ovote"
+    url: "https://github.com/jsoone24/ovote"
+    dates: "Mar — Jun 2022"
+    details:
+      - "Web-based online voting system built on Hyperledger Fabric"
+  - name: "AirPost — Drone Delivery System"
+    repo: "jsoone24/NC_AirPost"
+    url: "https://github.com/jsoone24/NC_AirPost"
+    dates: "Jun — Nov 2021"
+    details:
+      - "Package delivery by self-driving drone · team leader, drone hardware and software"
+  - name: "EXT2 Filesystem"
+    repo: "jsoone24/NC_EXT2Filesystem"
+    url: "https://github.com/jsoone24/NC_EXT2Filesystem"
+    dates: "Jan — Feb 2021"
+    details:
+      - "Implemented the EXT2 filesystem in C, from skeleton to completion"
+
+awards:
+  - name: "USENIX VehicleSec Student Grant"
+    year: "2026"
+  - name: "Silver Prize, 39th Hyungnam Science Award — College of Engineering, Soongsil University *(AirPost)*"
+    year: "2021"
+  - name: "Encouragement Prize, Smart System Competition — Soongsil University"
+    year: "2020"
+  - name: "Baekma Academic Excellence Scholarship, Soongsil University *(four semesters)*"
+    year: "2021 — 2023"
+  - name: "Kim Yongheon & Bang Kyungsook Special Scholarship, Soongsil University"
+    year: "2023"
