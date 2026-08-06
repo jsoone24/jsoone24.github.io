@@ -2,6 +2,7 @@ title: "Jongsoo Han"
 description: "Personal résumé and research profile of Jongsoo Han."
 url: "https://jsoone24.github.io"
 baseurl: ""
+google_analytics: "G-50Q1HV8583"
 exclude:
   - LICENSE
   - NOTICE.md
