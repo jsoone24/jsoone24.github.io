@@ -1,12 +1,12 @@
 profile:
   name: "Jongsoo Han"
-  description: "Jongsoo Han — security researcher working on autonomous systems, sensor fusion, and UAV control pipelines."
+  description: "Jongsoo Han - security researcher working on autonomous systems, sensor fusion, and UAV control pipelines."
   photo: "/assets/profile.jpg"
   location: "Republic of Korea"
   email: "jsoone24@gmail.com"
   copyright_year: 2026
   summary:
-    - "M.S. in Computer Science and Engineering, POSTECH — Computer Security Lab"
+    - "M.S. in Computer Science and Engineering, POSTECH - Computer Security Lab"
     - "Security of autonomous systems: sensor fusion and UAV control pipelines"
     - "Learning-based attacks on cyber-physical systems"
   contacts:
@@ -23,29 +23,32 @@ profile:
       external: true
 
 publications:
-  - title: "Blind Spot in Sensor Fusion: Exploiting an Architectural Vulnerability to Hijack and Precisely Control UAVs"
+  - title: "Blind Spot in Sensor Fusion: Exploiting an Architectural Vulnerability<br>to Hijack and Precisely Control UAVs"
     url: "https://www.usenix.org/conference/vehiclesec26/presentation/han"
     year: "2026"
     authors: "Jongsoo Han, Seulbae Kim"
     venue: "4th USENIX Symposium on Vehicle Security and Privacy (VehicleSec 26)"
     links:
       - text: "Paper"
+        icon: "paper"
         url: "/assets/publications/han-gap.pdf"
       - text: "Code"
+        icon: "code"
         url: "https://github.com/postech-compsec/GAP"
       - text: "Slides"
+        icon: "slides"
         url: "/assets/publications/vehiclesec26-slides-han.pdf"
 
 education:
   - institution: "Pohang University of Science and Technology (POSTECH)"
-    dates: "Sep 2024 — Aug 2026"
+    dates: "Sep 2024 - Aug 2026"
     degree: "M.S., Department of Computer Science and Engineering · [Computer Security Lab](https://compsec.postech.ac.kr/)"
     details:
       - text: "Advised by Prof. [Seulbae Kim](https://seulbae-security.github.io) · GPA 3.65 / 4.3"
       - text: "Thesis: [Blind Spot in Sensor Fusion: Exploiting an Architectural Vulnerability to Hijack and Precisely Control UAVs](https://postech.dcollection.net/srch/srchDetail/200001022658)"
       - text: "Coursework: Binary Analysis & Exploitation, Reinforcement Learning, Machine Learning, Computational Imaging, Drone-based IT Convergence"
   - institution: "Soongsil University"
-    dates: "Mar 2017 — Aug 2024"
+    dates: "Mar 2017 - Aug 2024"
     degree: "B.S. in Engineering · School of AI Convergence"
     details:
       - text: "Graduated 2nd in class (2 / 16) · GPA 4.2 / 4.5"
@@ -61,56 +64,56 @@ skills:
     items: "Linux, WSL, macOS, Windows, VSCode, Visual Studio, Vim"
 
 experience:
-  - role: "Teaching Assistant — Operating Systems"
-    dates: "Sep — Dec 2025"
+  - role: "Teaching Assistant - Operating Systems"
+    dates: "Sep - Dec 2025"
     organization: "Pohang University of Science and Technology · Department of Computer Science and Engineering"
     details:
-      - "Pintos labs — threads, user programs, virtual memory"
+      - "Pintos labs - threads, user programs, virtual memory"
   - role: "Exchange Student"
-    dates: "Sep — Dec 2023"
+    dates: "Sep - Dec 2023"
     organization: "Technological University Dublin · School of Computer Science"
-  - role: "Teaching Assistant — Basic Programming"
-    dates: "Mar — Jun 2022"
+  - role: "Teaching Assistant - Basic Programming"
+    dates: "Mar - Jun 2022"
     organization: "Soongsil University"
-  - role: "Teaching Assistant — Computer Architecture"
-    dates: "Sep — Dec 2021"
+  - role: "Teaching Assistant - Computer Architecture"
+    dates: "Sep - Dec 2021"
     organization: "Soongsil University"
     details:
-      - "32-bit ARM assembly labs — calling conventions, stack and recursion, sorting and matrix multiplication"
+      - "32-bit ARM assembly labs - calling conventions, stack and recursion, sorting and matrix multiplication"
   - role: "Undergraduate Research Intern"
-    dates: "Jan — Dec 2021"
+    dates: "Jan - Dec 2021"
     organization: "Soongsil University · Network Computing Lab (NCLab)"
     details:
       - "Embedded systems, the Linux kernel, and the FAT / EXT2 filesystems; planned the AirPost project"
 
 projects:
-  - name: "o_vote — Blockchain Voting System"
+  - name: "o_vote - Blockchain Voting System"
     repo: "jsoone24/ovote"
     url: "https://github.com/jsoone24/ovote"
-    dates: "Mar — Jun 2022"
+    dates: "Mar - Jun 2022"
     details:
       - "Web-based online voting system built on Hyperledger Fabric"
-  - name: "AirPost — Drone Delivery System"
+  - name: "AirPost - Drone Delivery System"
     repo: "jsoone24/NC_AirPost"
     url: "https://github.com/jsoone24/NC_AirPost"
-    dates: "Jun — Nov 2021"
+    dates: "Jun - Nov 2021"
     details:
       - "Package delivery by self-driving drone · team leader, drone hardware and software"
   - name: "EXT2 Filesystem"
     repo: "jsoone24/NC_EXT2Filesystem"
     url: "https://github.com/jsoone24/NC_EXT2Filesystem"
-    dates: "Jan — Feb 2021"
+    dates: "Jan - Feb 2021"
     details:
       - "Implemented the EXT2 filesystem in C, from skeleton to completion"
 
 awards:
   - name: "USENIX VehicleSec Student Grant"
     year: "2026"
-  - name: "Silver Prize, 39th Hyungnam Science Award — College of Engineering, Soongsil University *(AirPost)*"
+  - name: "Silver Prize, 39th Hyungnam Science Award - College of Engineering, Soongsil University *(AirPost)*"
     year: "2021"
-  - name: "Encouragement Prize, Smart System Competition — Soongsil University"
+  - name: "Encouragement Prize, Smart System Competition - Soongsil University"
     year: "2020"
   - name: "Baekma Academic Excellence Scholarship, Soongsil University *(four semesters)*"
-    year: "2021 — 2023"
+    year: "2021 - 2023"
   - name: "Kim Yongheon & Bang Kyungsook Special Scholarship, Soongsil University"
     year: "2023"

@@ -126,13 +126,38 @@ h1, h2, h3 { font-weight: 500; }
   letter-spacing: -0.01em;
   line-height: 1.35;
 }
-.publication-title { max-width: 44ch; }
+.publication-title { flex: 1 1 600px; }
 .publication-title a { color: inherit; border-bottom-color: transparent; }
 .publication-title a:hover { color: var(--accent); border-bottom-color: currentColor; }
 .meta { color: var(--muted); white-space: nowrap; }
 .authors { font-size: 14.5px; margin-top: 6px; }
 .muted { color: var(--muted); font-size: 14.5px; margin-top: 2px; }
-.publication-links { margin-top: 8px; }
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 10px;
+}
+.publication-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  line-height: 1.4;
+}
+.publication-link:hover { color: var(--accent); border-color: currentColor; }
+.publication-link svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 .details {
   margin-top: 10px;
   display: flex;
