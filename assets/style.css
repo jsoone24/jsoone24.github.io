@@ -127,6 +127,8 @@ h1, h2, h3 { font-weight: 500; }
   line-height: 1.35;
 }
 .publication-title { max-width: 44ch; }
+.publication-title a { color: inherit; border-bottom-color: transparent; }
+.publication-title a:hover { color: var(--accent); border-bottom-color: currentColor; }
 .meta { color: var(--muted); white-space: nowrap; }
 .authors { font-size: 14.5px; margin-top: 6px; }
 .muted { color: var(--muted); font-size: 14.5px; margin-top: 2px; }

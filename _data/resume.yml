@@ -24,12 +24,17 @@ profile:
 
 publications:
   - title: "Blind Spot in Sensor Fusion: Exploiting an Architectural Vulnerability to Hijack and Precisely Control UAVs"
+    url: "https://www.usenix.org/conference/vehiclesec26/presentation/han"
     year: "2026"
     authors: "Jongsoo Han, Seulbae Kim"
-    venue: "USENIX Symposium on Vehicle Security and Privacy (VehicleSec) 2026 · to appear"
+    venue: "4th USENIX Symposium on Vehicle Security and Privacy (VehicleSec 26)"
     links:
-      - text: "github.com/postech-compsec/GAP"
+      - text: "Paper"
+        url: "/assets/publications/han-gap.pdf"
+      - text: "Code"
         url: "https://github.com/postech-compsec/GAP"
+      - text: "Slides"
+        url: "/assets/publications/vehiclesec26-slides-han.pdf"
 
 education:
   - institution: "Pohang University of Science and Technology (POSTECH)"

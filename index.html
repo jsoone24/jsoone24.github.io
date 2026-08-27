@@ -45,7 +45,9 @@
         {% for publication in resume.publications %}
         <article>
           <div class="item-header">
-            <h3 class="publication-title">{{ publication.title }}</h3>
+            <h3 class="publication-title">
+              {% if publication.url %}<a href="{{ publication.url }}" target="_blank" rel="noopener">{{ publication.title }}</a>{% else %}{{ publication.title }}{% endif %}
+            </h3>
             <span class="meta">{{ publication.year }}</span>
           </div>
           <div class="authors">{{ publication.authors }}</div>
