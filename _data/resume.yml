@@ -23,15 +23,26 @@ profile:
       external: true
 
 publications:
+  - title: "SYMROS: Enabling Symbolic Execution for ROS 2 Robotic Systems (to appear)"
+    year: "2027"
+    authors: "Jangseop Choi, Jongsoo Han, Seulbae Kim"
+    venue: "49th International Conference on Software Engineering (ICSE 2027)"
+
   - title: "Blind Spot in Sensor Fusion: Exploiting an Architectural Vulnerability<br>to Hijack and Precisely Control UAVs"
     url: "https://www.usenix.org/conference/vehiclesec26/presentation/han"
     year: "2026"
     authors: "Jongsoo Han, Seulbae Kim"
-    venue: "4th USENIX Symposium on Vehicle Security and Privacy (VehicleSec 26)"
+    venue: "4th USENIX Symposium on Vehicle Security and Privacy (VehicleSec 2026)"
     links:
+      - text: "Site"
+        icon: "site"
+        url: "https://jsoone24.github.io/GAP-intro/"
       - text: "Paper"
         icon: "paper"
         url: "/assets/publications/han-gap.pdf"
+      - text: "Talk"
+        icon: "talk"
+        url: "https://www.youtube.com/watch?v=hoJGUDlVhzg"
       - text: "Code"
         icon: "code"
         url: "https://github.com/postech-compsec/GAP"

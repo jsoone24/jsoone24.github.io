@@ -197,3 +197,13 @@ footer {
   .page { padding: 56px 24px 80px; }
   .profile-list, .meta, .skills > div > span:last-child { white-space: normal; }
 }
+
+@media (max-width: 430px) {
+  .publication-links { gap: 4px; }
+  .publication-link { gap: 2px; padding: 6px 4px; }
+}
+
+@media (max-width: 359px) {
+  .publication-links { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .publication-link { justify-content: center; }
+}
