@@ -98,7 +98,7 @@ projects:
   - name: "ovote"
     selected: true
     url: "https://github.com/jsoone24/ovote"
-    dates: "Mar – Jun 2022"
+    dates: "Mar 2022 – Jun 2024"
     description: "Built an online voting system on Hyperledger Fabric. Wrote the voting logic in Go and connected it to a Node.js web app."
   - name: "EXT2 Filesystem"
     selected: true
