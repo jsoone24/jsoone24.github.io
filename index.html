@@ -7,10 +7,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{{ resume.profile.description | escape }}">
+  <link rel="canonical" href="{{ '/' | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ '/' | absolute_url }}">
+  <meta property="og:title" content="{{ resume.profile.name | escape }} | {{ resume.profile.role | escape }}">
+  <meta property="og:description" content="{{ resume.profile.description | escape }}">
+  <meta property="og:image" content="{{ '/assets/social-card.png' | absolute_url }}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ resume.profile.name | escape }}, {{ resume.profile.role | escape }}">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" sizes="any" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
   <title>{{ resume.profile.name }} - Résumé</title>
   <meta name="theme-color" content="#faf9f6">
   <link rel="preload" as="font" href="{{ '/assets/instrument-sans.woff2' | relative_url }}" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/print.css' | relative_url }}" media="print">
   {% if site.google_analytics %}
   <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
   <script>
@@ -44,6 +57,10 @@
           <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 10.5V17M7.5 7v.2M11.5 10.5V17m0-4a2.6 2.6 0 0 1 5.2 0v4" stroke-width="2.1"/></svg>
           LinkedIn
         </a></li>
+        <li><a href="{{ '/assets/Jongsoo-Han-Resume.pdf' | relative_url }}" download>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+          Resume PDF
+        </a></li>
       </ul>
     </header>
 
@@ -59,12 +76,7 @@
           <h3 class="publication-title">
             {% if publication.url %}<a href="{{ publication.url }}" target="_blank" rel="noopener">{{ publication.title }}</a>{% else %}{{ publication.title }}{% endif %}
           </h3>
-          <div class="authors">
-            {% assign authors = publication.authors | split: ", " %}
-            {% for author in authors -%}
-              {% if author == resume.profile.name %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}
-            {%- endfor %}
-          </div>
+          <div class="authors">{% include authors.html names=publication.authors %}</div>
           {% if publication.links %}
           <div class="publication-links" role="group" aria-label="{{ publication.conference }} {{ publication.year }} resources">
             {% for link in publication.links %}
@@ -170,5 +182,6 @@
       <span><a href="{{ '/privacy/' | relative_url }}">Privacy</a> · <a href="mailto:{{ resume.profile.email }}">{{ resume.profile.email }}</a></span>
     </footer>
   </main>
+  {% include print-resume.html %}
 </body>
 </html>

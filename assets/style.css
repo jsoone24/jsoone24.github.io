@@ -212,10 +212,14 @@ footer {
 @media (max-width: 374px) {
   .publication-links { display: grid; grid-template-columns: repeat(3, 1fr); }
   .publication-link { justify-content: center; }
-  .contacts li:first-child { width: 100%; }
   .awards > div { grid-template-columns: 1fr; gap: 2px; }
 }
 
 @media (pointer: coarse) {
   .contacts a, .publication-link { min-height: 44px; }
+}
+
+@media (max-width: 540px) {
+  .contacts { gap: 2px 16px; }
+  .contacts li:first-child { width: 100%; }
 }

@@ -56,6 +56,7 @@ education:
     degree: "B.S. in Engineering, School of AI Convergence"
     gpa: "4.2/4.5"
     details: "Graduated 2nd in a class of 16."
+    inline_details: true
     coursework: "Advanced Programming (C++), Sensors Motion & Robotics Engineering, Data Structures, Algorithms, Operating Systems, Computer Architecture"
   - institution: "Technological University Dublin"
     dates: "Sep – Dec 2023"
@@ -63,12 +64,13 @@ education:
 
 experience:
   - role: "Graduate Student Researcher"
+    research: true
     dates: "Sep 2024 – Aug 2026"
     organization: "Computer Security Lab, POSTECH"
     highlights:
       - "Identified a timing flaw in PX4 and ArduPilot. A faulty gyroscope reading can cause a drone to tilt before the autopilot detects the error."
       - "Developed GAP, a reinforcement learning policy that uses this delay to steer a drone. Trained the LSTM model with PyTorch and Ray RLlib across 30 parallel PX4 simulations."
-      - "Tested GAP on PX4 quadcopters with gyroscope errors emulated in firmware. Flight logs showed that the drone reached the target zone in all seven trials."
+      - "GAP reached the target in 85.1% of 1,200 simulated flights. A separately trained policy reached it in all seven PX4 flight tests with gyroscope errors emulated in firmware."
   - role: "Teaching Assistant, Operating Systems"
     dates: "Sep – Dec 2025"
     organization: "Department of Computer Science and Engineering, POSTECH"
@@ -81,47 +83,53 @@ experience:
     organization: "Soongsil University"
     description: "Assisted with 32-bit ARM assembly labs on the call stack, recursion, sorting, and matrix multiplication."
   - role: "Undergraduate Research Intern"
+    research: true
     dates: "Jan – Dec 2021"
     organization: "Network Computing Lab, Soongsil University"
     description: "Studied embedded systems, the Linux kernel, and the FAT and EXT2 file systems."
 
 projects:
   - name: "AirPost"
+    selected: true
     url: "https://github.com/jsoone24/NC_AirPost"
     dates: "Jun – Nov 2021"
-    description: "Led the AirPost team and built the delivery drone. Wrote a Python ROS node that received orders over MQTT and sent waypoints to the flight controller via MAVROS."
+    description: "Led the team and built an LTE-connected delivery drone. Wrote ROS software on a Jetson Nano to send waypoints to the Pixhawk 4 via MAVROS and lower packages with a motorized winch."
     award: "Silver Prize at Soongsil University’s 39th Hyungnam Science Award"
   - name: "ovote"
+    selected: true
     url: "https://github.com/jsoone24/ovote"
     dates: "Mar – Jun 2022"
     description: "Built an online voting system on Hyperledger Fabric. Wrote the voting logic in Go and connected it to a Node.js web app."
   - name: "EXT2 Filesystem"
+    selected: true
     url: "https://github.com/jsoone24/NC_EXT2Filesystem"
     dates: "Jan – Feb 2021"
     description: "Implemented block allocation and lookup in C for an EXT2-style file system, including triple-indirect blocks."
+  - name: "Article Recommender"
+    url: "https://github.com/jsoone24/ArticleRecommender"
+    dates: "2020"
+    description: "Developed a content-based news recommender using TextRank and cosine similarity. Connected an Android client to a Django backend that updated recommendations from each user’s reading history."
+    award: "Encouragement Prize at Soongsil University’s Smart System Competition"
 
 skills:
-  - label: "Security"
-    items: "Cyber-physical systems security, binary analysis and exploitation, flight log analysis"
   - label: "Programming"
-    items: "Python, C++, C, Go, TypeScript, Swift, Java"
+    items: "Python, C++, C"
+  - label: "Systems & Robotics"
+    items: "Linux, ROS, PX4, ArduPilot"
   - label: "Machine Learning"
     items: "Reinforcement learning, PyTorch, Ray RLlib"
-  - label: "Robotics"
-    items: "ROS, ROS 2, PX4, ArduPilot, Gazebo, MAVROS"
-  - label: "Systems & Tools"
-    items: "Linux, Git, Docker, MQTT, Hyperledger Fabric"
-  - label: "Web & Apps"
-    items: "React, Three.js, Vue, SwiftUI"
 
 awards:
   - name: "USENIX VehicleSec Student Grant"
+    selected: true
     year: "2026"
   - name: "Kim Yongheon & Bang Kyungsook Special Scholarship, Soongsil University"
     year: "2023"
   - name: "Baekma Academic Excellence Scholarship, Soongsil University *(four semesters)*"
+    selected: true
     year: "2021 – 2023"
   - name: "Silver Prize, 39th Hyungnam Science Award, College of Engineering, Soongsil University *(AirPost)*"
+    selected: true
     year: "2021"
-  - name: "Encouragement Prize, Smart System Competition, Soongsil University"
+  - name: "Encouragement Prize, Smart System Competition, Soongsil University *(Article Recommender)*"
     year: "2020"

@@ -1,0 +1,26 @@
+@page { size: A4; margin: 13mm 15mm; }
+.page, .skip { display: none; }
+body { color: #222931; background: white; font-size: 10.5pt; line-height: 1.25; }
+.print-resume[hidden] { display: block; }
+header { text-align: center; }
+header h1 { font-size: 23pt; letter-spacing: -.025em; line-height: 1.1; }
+header p { margin: 3pt 0; font-weight: 500; }
+nav { font-size: 10pt; }
+nav a + a { margin-left: 9pt; }
+a { text-decoration: none; color: #1c507c; }
+section { margin-top: 9pt; }
+h2 { font-size: 12pt; color: #1b476e; border-bottom: .7pt solid #899cae; padding-bottom: 2pt; margin-bottom: 4pt; break-after: avoid; }
+h3 { font-size: 10.9pt; line-height: 1.22; text-wrap: balance; margin: 0; }
+h3 span { font-weight: 400; }
+.entry { break-inside: avoid; }
+.entry > h3 { max-width: 80%; }
+.entry + .entry { margin-top: 5pt; }
+.line { display: table; width: 100%; }
+.line > * { display: table-cell; vertical-align: baseline; }
+.line > span { text-align: right; white-space: nowrap; font-size: 10pt; color: #414e5b; font-variant-numeric: tabular-nums; }
+.line-item strong { display: inline-block; width: 109pt; }
+ul { padding-left: 13pt; margin-top: 2pt; }
+li + li { margin-top: 2pt; }
+li::marker { color: #1c507c; }
+.line + .line, .line-item + .line-item { margin-top: 1.5pt; }
+.print-resume section:last-child em { font-style: normal; }

@@ -1,0 +1,77 @@
+<!-- Print and the downloadable PDF use the same single-column layout and resume data. -->
+<article class="print-resume" hidden>
+  <header>
+    <h1>{{ resume.profile.name }}</h1>
+    <p>{{ resume.profile.role }} &nbsp;·&nbsp; {{ resume.profile.location }}</p>
+    <nav aria-label="Contact information">
+      <a href="mailto:{{ resume.profile.email }}">{{ resume.profile.email }}</a>
+      <a href="{{ site.url }}/">{{ site.url | remove: 'https://' }}</a>
+      <a href="{{ resume.profile.github }}">{{ resume.profile.github | remove: 'https://' }}</a>
+      <a href="{{ resume.profile.linkedin }}">{{ resume.profile.linkedin | remove: 'https://www.' }}</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Education</h2>
+    {% for school in resume.education %}
+    <div class="entry">
+      <div class="line"><h3>{{ school.institution }}</h3><span>{{ school.dates }}</span></div>
+      <p>{{ school.degree }}{% if school.gpa %} · GPA {{ school.gpa }}{% endif %}{% if school.inline_details %} · {{ school.details }}{% endif %}</p>
+      {% if school.details and school.inline_details != true %}{{ school.details | markdownify }}{% endif %}
+    </div>
+    {% endfor %}
+  </section>
+
+  <section>
+    <h2>Research Experience</h2>
+    {% for role in resume.experience %}
+    {% if role.research %}
+    <div class="entry">
+      <div class="line"><h3>{{ role.role }} <span>· {{ role.organization }}</span></h3><span>{{ role.dates }}</span></div>
+      {% if role.highlights %}
+      <ul>{% for bullet in role.highlights %}<li>{{ bullet | escape }}</li>{% endfor %}</ul>
+      {% else %}<p>{{ role.description }}</p>{% endif %}
+    </div>
+    {% endif %}
+    {% endfor %}
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    {% for pub in resume.publications %}
+    <div class="entry">
+      <h3>{% if pub.url %}<a href="{{ pub.url }}">{% endif %}{{ pub.title }}{% if pub.url %}</a>{% endif %}</h3>
+      <p>{% include authors.html names=pub.authors %} · {{ pub.conference }} {{ pub.year }}{% if pub.status %} ({{ pub.status | downcase }}){% endif %}
+        {%- for resource in pub.links -%}
+          {%- if resource.icon == 'site' or resource.icon == 'code' %} · <a href="{{ resource.url }}">{% if resource.icon == 'site' %}Project page{% else %}{{ resource.text }}{% endif %}</a>{% endif -%}
+        {%- endfor -%}
+      </p>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section>
+    <h2>Selected Projects</h2>
+    {% assign selected_projects = resume.projects | where: "selected", true -%}
+    {% for project in selected_projects %}
+    <div class="entry">
+      <div class="line"><h3><a href="{{ project.url }}">{{ project.name }}</a></h3><span>{{ project.dates }}</span></div>
+      <p>{{ project.description }}</p>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    {% for skill in resume.skills %}
+    <p class="line-item"><strong>{{ skill.label }}</strong> {{ skill.items }}</p>
+    {% endfor %}
+  </section>
+
+  <section>
+    <h2>Selected Awards</h2>
+    {% for award in resume.awards %}
+    {% if award.selected %}<div class="line">{{ award.name | markdownify }}<span>{{ award.year }}</span></div>{% endif %}
+    {% endfor %}
+  </section>
+</article>
